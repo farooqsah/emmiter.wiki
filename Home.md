@@ -1,10 +1,13 @@
 Welcome to the emmiter wiki!
 
 event broadcast example 
+
 var emiter = new Emitter();
+
 var log1 = emiter.register("event_1", function () {
     console.log('test1')
 });
+
 
 var log2 = emiter.register("event_1", function () {
     console.log('test3')
