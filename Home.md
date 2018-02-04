@@ -20,6 +20,7 @@ emiter.execute("event_1");
 
 
 result should be 
+
 test1
 
 test3
